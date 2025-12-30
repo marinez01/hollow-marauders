@@ -5,3 +5,4 @@
 - 2025-12-26: add CI workflow
 - 2025-12-26: refactor contract for gas efficiency
 - 2025-12-27: refactor contract for gas efficiency
+- 2025-12-30: wire up wallet connect
