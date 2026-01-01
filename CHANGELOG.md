@@ -7,3 +7,4 @@
 - 2025-12-27: refactor contract for gas efficiency
 - 2025-12-30: wire up wallet connect
 - 2026-01-01: add batch mint support
+- 2026-01-01: document deployment steps
