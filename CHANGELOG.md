@@ -9,3 +9,4 @@
 - 2026-01-01: add batch mint support
 - 2026-01-01: document deployment steps
 - 2026-01-01: add collection config
+- 2026-01-05: add whitelist merkle verification
