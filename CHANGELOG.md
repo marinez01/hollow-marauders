@@ -13,3 +13,4 @@
 - 2026-01-20: add batch mint support
 - 2026-01-21: add whitelist merkle verification
 - 2026-01-23: add opensea metadata fields
+- 2026-01-23: add batch mint support
