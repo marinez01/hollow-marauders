@@ -15,3 +15,4 @@
 - 2026-01-23: add opensea metadata fields
 - 2026-01-23: add batch mint support
 - 2026-01-23: add frontend skeleton
+- 2026-01-24: add security notes
