@@ -16,3 +16,4 @@
 - 2026-01-23: add batch mint support
 - 2026-01-23: add frontend skeleton
 - 2026-01-24: add security notes
+- 2026-02-10: bump dependency versions
