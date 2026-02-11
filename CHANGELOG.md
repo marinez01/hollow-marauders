@@ -17,3 +17,4 @@
 - 2026-01-23: add frontend skeleton
 - 2026-01-24: add security notes
 - 2026-02-10: bump dependency versions
+- 2026-02-11: reduce contract size
