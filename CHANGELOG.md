@@ -19,3 +19,4 @@
 - 2026-02-10: bump dependency versions
 - 2026-02-11: reduce contract size
 - 2026-02-13: add tests for the allowlist
+- 2026-02-13: add batch mint support
