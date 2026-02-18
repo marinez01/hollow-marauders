@@ -23,3 +23,4 @@
 - 2026-02-17: add metadata generation script
 - 2026-02-17: document deployment steps
 - 2026-02-17: document deployment steps
+- 2026-02-18: update license headers
