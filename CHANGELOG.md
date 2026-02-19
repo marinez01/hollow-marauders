@@ -26,3 +26,4 @@
 - 2026-02-18: update license headers
 - 2026-02-18: document deployment steps
 - 2026-02-18: add collection config
+- 2026-02-19: update license headers
