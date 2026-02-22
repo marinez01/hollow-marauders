@@ -29,3 +29,4 @@
 - 2026-02-19: update license headers
 - 2026-02-19: document deployment steps
 - 2026-02-22: add batch mint support
+- 2026-02-22: update README with setup instructions
