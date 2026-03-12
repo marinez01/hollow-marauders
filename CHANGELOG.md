@@ -32,3 +32,4 @@
 - 2026-02-22: update README with setup instructions
 - 2026-03-05: document deployment steps
 - 2026-03-09: configure hardhat network
+- 2026-03-12: optimize tokenURI loop
