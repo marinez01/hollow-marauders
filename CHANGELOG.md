@@ -33,3 +33,4 @@
 - 2026-03-05: document deployment steps
 - 2026-03-09: configure hardhat network
 - 2026-03-12: optimize tokenURI loop
+- 2026-03-14: add collection config
