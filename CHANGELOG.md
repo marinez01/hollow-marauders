@@ -36,3 +36,4 @@
 - 2026-03-14: add collection config
 - 2026-03-14: add security notes
 - 2026-03-14: add pinata upload helper
+- 2026-03-17: add frontend skeleton
