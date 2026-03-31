@@ -40,3 +40,4 @@
 - 2026-03-17: tweak gas limits in config
 - 2026-03-17: refactor contract for gas efficiency
 - 2026-03-23: wire up wallet connect
+- 2026-03-31: fix royalty calculation
