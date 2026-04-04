@@ -41,3 +41,4 @@
 - 2026-03-17: refactor contract for gas efficiency
 - 2026-03-23: wire up wallet connect
 - 2026-03-31: fix royalty calculation
+- 2026-04-04: clean up unused imports
