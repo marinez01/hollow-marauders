@@ -45,3 +45,4 @@
 - 2026-04-04: reduce contract size
 - 2026-04-04: improve error handling in deploy script
 - 2026-04-07: optimize tokenURI loop
+- 2026-04-12: add whitelist merkle verification
