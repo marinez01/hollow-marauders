@@ -47,3 +47,4 @@
 - 2026-04-07: optimize tokenURI loop
 - 2026-04-12: add whitelist merkle verification
 - 2026-04-13: reduce contract size
+- 2026-04-13: bump dependency versions
