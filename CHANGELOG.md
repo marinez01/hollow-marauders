@@ -48,3 +48,4 @@
 - 2026-04-12: add whitelist merkle verification
 - 2026-04-13: reduce contract size
 - 2026-04-13: bump dependency versions
+- 2026-04-15: add .env.example
