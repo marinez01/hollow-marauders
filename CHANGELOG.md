@@ -50,3 +50,4 @@
 - 2026-04-13: bump dependency versions
 - 2026-04-15: add .env.example
 - 2026-04-15: clean up unused imports
+- 2026-04-17: refactor contract for gas efficiency
