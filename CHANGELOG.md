@@ -54,3 +54,4 @@
 - 2026-04-17: fix mint logic edge case
 - 2026-04-17: add whitelist merkle verification
 - 2026-04-18: update README with setup instructions
+- 2026-04-22: fix royalty calculation
