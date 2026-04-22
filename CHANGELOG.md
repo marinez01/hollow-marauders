@@ -55,3 +55,4 @@
 - 2026-04-17: add whitelist merkle verification
 - 2026-04-18: update README with setup instructions
 - 2026-04-22: fix royalty calculation
+- 2026-04-22: optimize tokenURI loop
