@@ -58,3 +58,4 @@
 - 2026-04-22: optimize tokenURI loop
 - 2026-04-22: add security notes
 - 2026-04-23: configure hardhat network
+- 2026-04-24: add whitelist merkle verification
